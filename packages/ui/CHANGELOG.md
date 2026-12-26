@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.7](https://github.com/F3-Nation/f3-nation/compare/pkg-ui@0.3.6...pkg-ui@0.3.7) (2026-12-26)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/shared bumped to 0.11.1
+
 ## [0.3.6](https://github.com/F3-Nation/f3-nation/compare/pkg-ui@0.3.5...pkg-ui@0.3.6) (2026-12-23)
 
 
